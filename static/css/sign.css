@@ -1,0 +1,128 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f0f5f0; /* Soft greenish background from your original design */
+}
+
+.page-wrapper {
+    width: 100%;
+    max-width: 440px;
+    margin: 50px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Brand Header (Logo + Title) */
+.brand-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+/* Controls the logo image size */
+.page-wrapper .icon {
+    width: 34px !important;
+    height: auto !important;
+    object-fit: contain;
+}
+
+.page-wrapper h1 {
+    color: #096A2E; /* Your signature deep green */
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Card Container */
+.register-container {
+    background-color: #ffffff;
+    border: 1px solid #d4e0d4;
+    border-radius: 8px;
+    padding: 35px 40px;
+    width: 100%;
+    box-shadow: 0 4px 15px rgba(9, 106, 46, 0.08);
+}
+
+.page-wrapper h2 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #2b3d2f;
+    text-align: center;
+    margin: 0 0 15px 0;
+}
+
+/* Horizontal Divider Line */
+.divider {
+    border: none;
+    border-top: 2px solid #096A2E; /* Green accent divider */
+    margin: 0 0 25px 0;
+    width: 100%;
+}
+
+/* Input Fields */
+.page-wrapper input {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 16px;
+    border: 1px solid #ccdcd0;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+    color: #333333;
+    background-color: #ffffff;
+    transition: all 0.2s;
+}
+
+.page-wrapper input::placeholder {
+    color: #888888;
+}
+
+.page-wrapper input:focus {
+    border-color: #096A2E;
+    box-shadow: 0 0 5px rgba(9, 106, 46, 0.25);
+}
+
+/* Green Submit Button */
+.page-wrapper button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+    background-color: #096A2E; /* Deep green button */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.page-wrapper button:hover {
+    background-color: #064d21; /* Darker shade on hover */
+}
+
+.page-wrapper p {
+    font-size: 13px;
+    color: #555555;
+    text-align: center;
+}
+
+#message {
+    color: #d93025;
+    margin-top: 10px;
+}
+
+@media (max-width: 480px) {
+    .register-container {
+        padding: 25px 20px;
+    }
+}

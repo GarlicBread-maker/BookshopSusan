@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+
+{% block title %}Log In - Book World{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/log.css') }}">
+{% endblock %}
+
+{% block content %}
+    <div class="page-wrapper">
+        <!-- Brand Header (Logo + Title outside the card) -->
+        <div class="brand-header">
+            <img src="{{ url_for('static', filename='img/bookdplogo.png') }}" alt="Book World Logo" class="icon">
+            <h1>Book World</h1>
+        </div>
+
+        <!-- Main Form Container Card -->
+        <div class="login-container">
+            <h2>Welcome Back!</h2>
+            <hr class="divider">
+
+            <form method="POST" action="{{ url_for('login') }}">
+                <div class="form-group">
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="Username"
+                        required
+                    />
+                </div>
+
+                <div class="form-group">
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Password"
+                        required
+                    />
+                </div>
+                <button type="submit" class="auth-btn">Daxil Ol</button>
+            </form>
+
+            <div class="auth-link register-link-text">
+                Don't have an account?
+                <a href="{{ url_for('register') }}">Register</a>
+            </div>
+        </div>
+    </div>
+{% endblock %}

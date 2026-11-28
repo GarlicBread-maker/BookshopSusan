@@ -1,0 +1,157 @@
+{% extends 'base.html' %}
+
+{% block title %}Book World{% endblock %}
+
+{% block content %}
+    <!-- HERO SECTION -->
+  <div class="shipping">
+        <div>🚚Free shipping orders over £10</div>
+        <div>🔐30 days money back guarantee</div>
+        <div>📦Free Delivery available to UK</div>
+        <div>🛫Shipping from Warehouses: UK , US</div>
+    </div>
+
+    <section>
+        <img src="{{ url_for('static', filename='img/bookdp.png') }}" alt="Book World offers" class="bibi">
+    </section>
+
+    <!-- NEW RELEASES -->
+    <section class="new-Releases" id="new-releases">
+        <h2>New Releases</h2>
+
+        <div class="books">
+            <div>
+                <a href="https://bookdp.co.uk/products/dark-forest-three-body-problem-1784971618/">
+                    <img src="{{ url_for('static', filename='img/66562105.jpg') }}" alt="Dark Forest" class="book1">
+                </a>
+                <p>Dark Forest</p>
+                <p>£12.99</p>
+            </div>
+
+            <div>
+                <a href="https://bookdp.co.uk/products/think-twice-bestselling-creator-netflix-1529906105/">
+                    <img src="{{ url_for('static', filename='img/198494009.jpg') }}" alt="Think Twice" class="book1">
+                </a>
+                <p>Think Twice</p>
+                <p>£10.50</p>
+            </div>
+
+            <div>
+                <a href="https://bookdp.co.uk/products/atomic-habits-proven-build-break-1847941834/">
+                    <img src="{{ url_for('static', filename='img/15217381-L.jpg') }}" alt="Atomic Habits" class="book1">
+                </a>
+                <p>Atomic Habits</p>
+                <p>£8.99</p>
+            </div>
+
+            <div>
+                <a href="https://bookdp.co.uk/products/holly-jackson-collection-books-murder-7038698044/">
+                    <img src="{{ url_for('static', filename='img/518AyJLEoCL._SX342_SY445_.jpg') }}" alt="Holly Jackson Collection 4 Books Set" class="book1">
+                </a>
+                <p>Holly Jackson Collection 4 Books Set</p>
+                <p>£15.99</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categor" id="categories">
+        <h2>Popular Categories in Books</h2>
+
+        <div class="categories">
+
+            <div class="category">
+                <div class="circle">
+                    <img src="{{ url_for('static', filename='img/Childrens-books-150x150.jpg') }}"
+                         alt="Children's Books">
+                </div>
+                <p>Children's books</p>
+            </div>
+
+            <div class="category">
+                <div class="circle">
+                    <img src="{{ url_for('static', filename='img/Graphic-novels-and-manga-150x150.jpg') }}"
+                         alt="Graphic Novels and Manga">
+                </div>
+                <p>Graphic novels &amp; manga</p>
+            </div>
+
+            <div class="category">
+                <div class="circle">
+                    <img src="{{ url_for('static', filename='img/Literature-and-fiction-150x150.jpg') }}"
+                         alt="Literature and Fiction">
+                </div>
+                <p>Literature &amp; fiction</p>
+            </div>
+
+            <div class="category">
+                <div class="circle">
+                    <img src="{{ url_for('static', filename='img/Teen-and-young-adults-150x150.jpg') }}"
+                         alt="Teens and Young Adults">
+                </div>
+                <p>Teens &amp; YA</p>
+            </div>
+
+            <div class="category">
+                <div class="circle">
+                    <img src="{{ url_for('static', filename='img/Romance-150x150.jpg') }}"
+                         alt="Romance">
+                </div>
+                <p>Romance</p>
+            </div>
+
+            <div class="category">
+                <div class="circle">
+                    <img src="{{ url_for('static', filename='img/Mystery-and-thriller-150x150.jpg') }}"
+                         alt="Mystery and Thriller">
+                </div>
+                <p>Suspense &amp; Thriller</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROMOTIONAL BANNER -->
+    <section id="deals">
+        <img src="{{ url_for('static', filename='img/Capture.PNG') }}" alt="Summer romance reads" class="tok">
+    </section>
+
+    <!-- BEST SELLERS -->
+    <section class="bestsellers" id="best-sellers">
+        <h2>Our Best Sellers</h2>
+
+        <div class="bestseller">
+
+            <div>
+                <a href="https://bookdp.co.uk/products/maze-cutter-runner-novel-b09yjbp6x5/">
+                    <img src="{{ url_for('static', filename='img/412ViIzV5QL._SY445_SX342_.jpg') }}"
+                         alt="The Maze Cutter" class="book1">
+                </a>
+                <h3>The Maze Cutter</h3>
+                <p>£11.99</p>
+            </div>
+
+            <div>
+                <img src="{{ url_for('static', filename='img/36036821.jpg') }}"
+                     alt="Lost Coast" class="book1">
+                <h3>Lost Coast</h3>
+                <p>£9.99</p>
+            </div>
+
+            <div>
+                <img src="{{ url_for('static', filename='img/images12.png') }}"
+                     alt="Endgame" class="book1">
+                <h3>Endgame</h3>
+                <p>£14.99</p>
+            </div>
+
+            <div>
+                <img src="{{ url_for('static', filename='img/images (1).jfif') }}"
+                     alt="Shadow King" class="book1">
+                <h3>Shadow King</h3>
+                <p>£13.20</p>
+            </div>
+
+        </div>
+    </section>
+{% endblock %}

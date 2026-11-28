@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+
+{% block title %}Register - Book World{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/sign.css') }}">
+{% endblock %}
+
+{% block content %}
+    <div class="page-wrapper">
+        <!-- Logo and Title Header (Outside the card) -->
+        <div class="brand-header">
+            <img src="{{ url_for('static', filename='img/bookdplogo.png') }}" alt="Book World Logo" class="icon">
+            <h1>Book World</h1>
+        </div>
+
+        <!-- Main Form Card Container -->
+        <div class="register-container">
+            <h2>Create an Account</h2>
+            <hr class="divider">
+
+            <form id="registerForm" method="POST" action="{{ url_for('register') }}">
+                <input type="text" id="username" name="username" placeholder="Username" required>
+                <input type="email" id="email" name="email" placeholder="Email" required>
+                <input type="password" id="password" name="password" placeholder="Password" required>
+                <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm Password" required>
+
+                <button type="submit">Register</button>
+
+                <p id="message"></p>
+            </form>
+
+            <p style="margin-top: 18px;">
+                Already have an account?
+                <a href="{{ url_for('login') }}" style="color: #096A2E; font-weight: 600; text-decoration: none;">Log in</a>
+            </p>
+        </div>
+    </div>
+{% endblock %}
+
+{% block scripts %}
+    <script src="{{ url_for('static', filename='js/register.js') }}"></script>
+{% endblock %}

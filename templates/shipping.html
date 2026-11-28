@@ -1,0 +1,69 @@
+{% extends 'base.html' %}
+
+{% block title %}Shipping Policy - Book World{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/shipping.css') }}">
+{% endblock %}
+
+{% block content %}
+  <div class="shipping">
+        <div>🚚Free shipping orders over £10</div>
+        <div>🔐30 days money back guarantee</div>
+        <div>📦Free Delivery available to UK</div>
+        <div>🛫Shipping from Warehouses: UK , US</div>
+    </div>
+    <main class="policy-container">
+        <h1 class="main-title">Shipping policy</h1>
+        
+        <h2>Shipping Policy</h2>
+        <p>We are committed to delivering your orders in a timely and efficient manner. Our shipping policy is designed to provide clarity on the delivery times and costs associated with your orders. Please review the following details.</p>
+
+        <h2>Free Shipping</h2>
+        <p>We are pleased to offer free shipping to the following countries:</p>
+        <ul>
+            <li>United States (US)</li>
+            <li>Australia (AUS)</li>
+            <li>New Zealand (NZ)</li>
+            <li>United Kingdom (UK)</li>
+        </ul>
+
+        <h2>Delivery Times</h2>
+        <p>Our delivery times range from 6 to 20 days, depending on the location of our warehouse in relation to your shipping address.</p>
+        <ul>
+            <li><strong>If the book is available in a local warehouse:</strong> Delivery will be faster.</li>
+            <li><strong>If the book is shipped from our international warehouses:</strong> It may take longer due to additional transit times and customs processing.</li>
+        </ul>
+
+        <h2>Shipping Rates</h2>
+        <p>For all other countries, a standard shipping fee of $8 applies.</p>
+        
+        <table class="rates-table">
+            <thead>
+                <tr>
+                    <th>Region</th>
+                    <th>Shipping Cost</th>
+                    <th>Delivery Time</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>US, AUS, NZ, UK</td>
+                    <td>Free</td>
+                    <td>6-20 days</td>
+                </tr>
+                <tr>
+                    <td>Other Countries</td>
+                    <td>$8</td>
+                    <td>6-20 days</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p class="footnote">We strive to ensure your orders are delivered within the estimated timeframe. 
+            However, please note that external factors such as customs delays, weather conditions, and shipping carrier issues may affect delivery times. 
+            We appreciate your understanding and patience.</p>
+        
+        <p class="footnote">For any queries regarding our shipping policy, feel free to contact our customer support team.</p>
+    </main>
+{% endblock %}

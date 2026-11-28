@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact Us - Book World{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/contact.css') }}">
+{% endblock %}
+
+{% block content %}
+  <div class="shipping">
+        <div>🚚Free shipping orders over £10</div>
+        <div>🔐30 days money back guarantee</div>
+        <div>📦Free Delivery available to UK</div>
+        <div>🛫Shipping from Warehouses: UK , US</div>
+    </div>
+    <div class="hero-section">
+      <h1>We're here for you</h1>
+      <p>Our friendly team is always here to assist via email.</p>
+      <p>
+        For other inquiries, please contact us at
+        <a href="mailto:support@bookworld.com">support@bookworld.com</a>. Thank
+        you!
+      </p>
+    </div>
+
+    <div class="info-section">
+      <div class="info-label">Head Office</div>
+      <div class="info-content">
+        <p>345 Spear Street San Francisco, CA 94105</p>
+        <p>United States</p>
+        <p style="margin-top: 15px; margin-bottom: 15px; color: #777777">
+          +1 415-736-0000
+        </p>
+        <p>
+          <a href="mailto:service@bookworld.com">service@bookworld.com</a>
+        </p>
+      </div>
+
+      <div class="info-label">Connect</div>
+      <div class="info-content">
+        <ul class="social-list">
+          <li>
+            <i class="fa-brands fa-instagram"></i><a href="#">Instagram</a>
+          </li>
+          <li>
+            <i class="fa-brands fa-facebook-f"></i><a href="#">Facebook</a>
+          </li>
+          <li><i class="fa-brands fa-twitter"></i><a href="#">Twitter</a></li>
+          <li>
+            <i class="fa-brands fa-pinterest-p"></i><a href="#">Pinterest</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-banner">
+      <div class="tagline">Get in touch</div>
+      <h2>We look forward to<br />hearing from you</h2>
+    </div>
+{% endblock %}

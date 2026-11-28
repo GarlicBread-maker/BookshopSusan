@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Book World{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/final.css') }}">
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='img/bookdplogo.png') }}">
+    {% block extra_css %}{% endblock %}
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header">
+
+            <div class="bookworld">
+                <a href="{{ url_for('home') }}" id="bookworld">
+                    <img src="{{ url_for('static', filename='img/bookdplogo.png') }}" alt="x-icon" width="30px" class="icon">
+                    <h1>Book World</h1>
+                </a>
+            </div>
+
+            <div class="ala">
+                <input class="search" type="search"
+                       placeholder="Search books..."
+                       aria-label="Search books">
+            </div>
+
+            <div id="ala">
+                {% if session.get('username') %}
+                    <span class="a">{{ session.get('username') }}</span>
+                    <a href="{{ url_for('logout') }}" class="a">Log out</a>
+                {% else %}
+                    <a href="{{ url_for('login') }}" class="a">
+                        Log in
+                    </a>
+                    <a href="{{ url_for('register') }}" class="a">
+                        Register
+                    </a>
+                {% endif %}
+            </div>
+
+        </div>
+
+        <div class="header2">
+            <div id="header2">
+                <a class="a" href="{{ url_for('home') }}#categories">❤️‍🔥Shop by category</a>
+                <a class="a" href="{{ url_for('home') }}#new-releases">📣New releases</a>
+                <a class="a" href="{{ url_for('home') }}#best-sellers">📈Best sellers</a>
+                <a class="a" href="{{ url_for('home') }}#deals">🔖Cupon Deals</a>
+            </div>
+
+            <a class="a" href="{{ url_for('home') }}#deals">Shop Today’s Deals</a>
+        </div>
+    </header>
+
+    <!-- SHIPPING -->
+  
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+            <div style="width: 90%; max-width: 800px; margin: 15px auto;">
+                {% for category, message in messages %}
+                    <div style="padding: 12px 16px; margin-bottom: 10px; border-radius: 6px; background-color: #e8f5e9; color: #096A2E; border: 1px solid #c8e6c9; text-align: center; font-weight: bold;">
+                        {{ message }}
+                    </div>
+                {% endfor %}
+            </div>
+        {% endif %}
+    {% endwith %}
+
+    <!-- MAIN CONTENT -->
+    {% block content %}{% endblock %}
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer1">
+            <p>Welcome to 📚Book World!</p>
+
+            We have more than 20 million titles and offer free delivery worldwide to
+            over 170 countries. We also really, really love books. Looking for your
+            new favourite book? Browse some of our top categories such as Children’s
+            Books, Fiction, Graphic Novels, Anime &amp; Manga, Food &amp; Drink books,
+            Crafts &amp; Hobbies, Art &amp; Photography, Biography, and Crime &amp; Thriller.
+            Our editors have created lovely features for you to explore: Adult
+            colouring books, Harry Potter, Roald Dahl, Books on screen, Man Booker
+            Prize winners, LEGO, Minecraft and more.
+        </div>
+
+        <div class="footer2">
+
+            <div class="div">
+                <div>
+                    <a href="{{ url_for('contact') }}" class="other">Contact Us</a>
+                </div>
+
+                <div>
+                    <a href="{{ url_for('privacy') }}" class="other">Privacy Policy</a>
+                </div>
+
+                <div>
+                    <a href="{{ url_for('shipping') }}" class="other">Shipping Policy</a>
+                </div>
+            </div>
+
+            <img src="{{ url_for('static', filename='img/Capture1.PNG') }}" alt="Payment methods" class="cards">
+
+        </div>
+
+    </footer>
+
+    {% block scripts %}{% endblock %}
+</body>
+</html>

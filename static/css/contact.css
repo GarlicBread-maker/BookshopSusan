@@ -1,0 +1,328 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+a {
+    color: #1a0dab;
+    text-decoration: underline;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+/* HEADER */
+
+.header {
+    background-color: #096A2E;
+    padding: 20px 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.bookworld {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+#bookworld {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #f5f5f5;
+}
+
+#bookworld .icon {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+}
+
+#bookworld h1 {
+    margin: 0;
+    font-size: 36px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.ala {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    min-width: 0;
+}
+
+.search {
+    width: 100%;
+    max-width: 600px;
+    height: 42px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #cccccc;
+    font-size: 16px;
+    margin: 0;
+}
+
+#ala {
+    flex-shrink: 0;
+}
+
+.a {
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 18px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* SECOND HEADER */
+
+.header2 {
+    background-color: #096A2E;
+    color: rgb(231, 231, 231);
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 15px 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#header2 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 30px;
+    flex-wrap: nowrap;
+}
+
+.header2 > div:last-child {
+    white-space: nowrap;
+}
+
+/* SHIPPING BAR */
+
+.shipping {
+    background-color: #f5f2ea;
+    height: 35px;
+    padding: 0 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #333333;
+}
+
+/* CONTACT INTRODUCTION */
+
+.hero-section {
+    background-color: #d6eaff;
+    text-align: center;
+    padding: 80px 20px;
+    border-bottom: 4px solid #6ba4e8;
+}
+
+.hero-section h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 15px 0;
+    color: #111111;
+}
+
+.hero-section p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin: 10px 0;
+    color: #444444;
+}
+
+/* OFFICE AND SOCIAL INFORMATION */
+
+.info-section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 65px 30px;
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    row-gap: 45px;
+    column-gap: 25px;
+    align-items: start;
+}
+
+.info-label {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #111111;
+}
+
+.info-content {
+    min-width: 0;
+    font-size: 0.95rem;
+    color: #444444;
+}
+
+.info-content p {
+    margin: 0 0 15px;
+    line-height: 1.5;
+}
+
+.info-content p:nth-child(3) {
+    color: #777777;
+}
+
+.social-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.social-list li {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.social-list i {
+    font-size: 1.1rem;
+    width: 20px;
+    text-align: center;
+    color: #333333;
+}
+
+.social-list a {
+    color: #333333;
+    text-decoration: none;
+}
+
+.social-list a:hover {
+    text-decoration: underline;
+}
+
+/* GET IN TOUCH BANNER */
+
+.footer-banner {
+    background-color: #d1f7ec;
+    text-align: center;
+    padding: 80px 20px;
+    min-height: 360px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-banner .tagline {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+    color: #555555;
+    margin-bottom: 25px;
+}
+
+.footer-banner h2 {
+    font-size: 2.4rem;
+    line-height: 1.3;
+    font-weight: 700;
+    color: #111111;
+    margin: 0;
+}
+
+/* MAIN FOOTER DESCRIPTION */
+
+.global-footer {
+    width: 100%;
+}
+
+.footer1 {
+    background-color: #F5F5F5;
+    padding: 45px 30px;
+    text-align: center;
+    font-family: sans-serif;
+    color: #333333;
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.footer1 p {
+    margin: 0 0 15px;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+/* BOTTOM FOOTER */
+
+.footer2 {
+    background-color: #096A2E;
+    color: #F5F5F5;
+    font-family: sans-serif;
+    min-height: 65px;
+    padding: 15px 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 0;
+}
+
+.div {
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.other {
+    text-decoration: none;
+    color: #F5F5F5;
+}
+
+.other:hover {
+    text-decoration: underline;
+}
+
+.cards {
+    padding: 0;
+    margin: 0;
+    width: 210px;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .header {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .ala {
+        order: 3;
+        flex-basis: 100%;
+    }}
